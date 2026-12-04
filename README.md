@@ -113,7 +113,7 @@
 ### 🚙 Kookmin Autonomous Driving Competition (Auto-k) &nbsp;👑 `Team Lead`
 > Xycar 플랫폼 미션 트랙 주행 + SLAM 기반 자율주차
 
-- 4인 팀의 팀장으로 참가해 **신호등 출발 · 라바콘 회피 · 추월**을 구현하고, 막혀 있던 보행자 회피 구간도 이어받아 마무리했습니다.
+- 4인 팀의 팀장으로 참가해 **신호등 출발 · 라바콘 회피 · 추월**을 구현하였습니다.
 - Sliding Window 차선 검출 + Pure Pursuit 추종을 ROS2로 구현했습니다.
 - ROS1 기반 SLAM 자율주차 코드를 ROS2로 이식하고 개발계획서를 작성했습니다.
 - **Role**: 팀장 (4인 팀)
