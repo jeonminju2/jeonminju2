@@ -49,7 +49,7 @@
 
 ## 🚗 Featured — Robotics & Autonomous Driving
 
-### 🏁 AutoRace 2026 — LIMO 자율주행 SW &nbsp;`판단·제어 파트 팀장`
+### 🏁 AutoRace 2026 — LIMO 자율주행 SW &nbsp;`판단·제어 파트`
 
 **8개 미션(총 100점)이 이어진 10m × 6m 트랙을 제한시간 10분 안에 한 바퀴 완주하는 ROS2 주행 스택**
 
@@ -63,7 +63,7 @@
 
 | Role | Period | Tech | Result |
 |---|---|---|---|
-| 판단·제어 팀장 (4인) | 2026.09 ~ 2026.11 | ROS2 · LiDAR · YOLO · EKF · OpenCV | 실차 **0.9~1.0 m/s 전 구간 완주** · 65개 테스트 통과 (1차 개발 기준) |
+| 판단·제어 (4인) | 2026.09 ~ 2026.11 | ROS2 · LiDAR · YOLO · EKF · OpenCV | 실차 **0.9~1.0 m/s 전 구간 완주** · 65개 테스트 통과 (1차 개발 기준) |
 
 🔗 [Autosan](https://github.com/jeonminju2/Autosan)
 
