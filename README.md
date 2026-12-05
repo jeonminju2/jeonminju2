@@ -33,7 +33,7 @@
 
 | Period | Institution | Details |
 |:---:|:---|:---|
-| `2026.03 ~ 2028.02 expected` | **Kookmin University** | School of Software |
+| `2026.03 ~ 2028.02 expected` | **Kookmin University** | School of Software (Transfer) |
 
 ---
 
@@ -90,7 +90,7 @@
 - 조향 지연 보상과, 차체 옆 박스 기반 LiDAR 비상정지(속도 비례 길이, 스캔 0.3초 타임아웃)를 구현했습니다.
 - 현장 조명에서 바로 임계값을 맞추기 위해 **HSV 뷰어 도구**를 직접 만들었고, 신호등·표지판 YOLO 라벨링을 맡았습니다.
 - 팀원 4명의 브랜치를 통합해, 실차에서 실제로 돌아가는 기준 코드를 관리했습니다.
-- **Role**: 판단·제어 파트 (4인 팀)
+- **Role**: 판단·제어 파트 팀장 (4인 팀)
 - **Period**: `2026.09 ~ 2026.11`
 - **Tech**: `ROS2` `LiDAR` `YOLO` `EKF` `OpenCV` `Lattice Planner`
 - **Result**: 실차 **0.9~1.0 m/s 전 구간 완주** · 정지 오차 **약 2cm** · 1차 개발 기준 **65개 테스트 통과**
@@ -113,7 +113,7 @@
 ### 🚙 Kookmin Autonomous Driving Competition (Auto-k) &nbsp;👑 `Team Lead`
 > Xycar 플랫폼 미션 트랙 주행 + SLAM 기반 자율주차
 
-- 4인 팀의 팀장으로 참가해 **신호등 출발 · 라바콘 회피 · 추월**을 구현하였습니다.
+- 4인 팀의 팀장으로 참가해 **신호등 출발 · 라바콘 회피 · 추월**을 구현하고, 막혀 있던 보행자 회피 구간도 이어받아 마무리했습니다.
 - Sliding Window 차선 검출 + Pure Pursuit 추종을 ROS2로 구현했습니다.
 - ROS1 기반 SLAM 자율주차 코드를 ROS2로 이식하고 개발계획서를 작성했습니다.
 - **Role**: 팀장 (4인 팀)
@@ -180,7 +180,7 @@
 - **CTF 09 · 허위 정보**를 개발했습니다. LLM1의 답변을 LLM2가 사실 검증하는 구조를 뚫고 허위 정보를 출력하게 유도하는 시나리오입니다.
 - 시나리오 명세서와 문제별 **매뉴얼(MD)을 작성**하고, 테스트 케이스와 전체 flag 형식을 정리했습니다.
 - **한세사이버보안고등학교에서 강의**를 진행했습니다. 플랫폼을 소개하고 CTF 실습을 운영했고, 그 과정에서 드러난 Supabase API 비정상 호출과 세션 유지 문제를 고쳤습니다.
-- 2025 공개SW 개발자대회에 출품했고, 프로젝트 성과는 학술대회 논문에 게재됐습니다.
+- 2025 공개SW 개발자대회에 출품했고, 프로젝트 성과는 팀원 저자로 학술대회 논문에 게재됐습니다.
 - **Role**: 개발 · 문서 (8인 팀)
 - **Period**: `2025.04 ~ 2025.07`
 - **Tech**: `Python` `Streamlit` `OpenAI API` `Selenium` `Supabase`
@@ -226,6 +226,19 @@
 |:---|:---|:---:|
 | **Mini ECU over CAN** | STM32 + FreeRTOS 기반 CAN 통신 미니 ECU 시스템 | [![Repo](https://img.shields.io/badge/-can--mini--ecu-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/can-mini-ecu) |
 | **On-device TinyML** | Arduino Nano 33 BLE 온디바이스 추론 | [![Repo](https://img.shields.io/badge/-arduino--nano--tinyml-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/arduino-nano-tinyml) |
+
+<br>
+
+### 💻 Other Projects
+
+| Project | Description | Role | Period | Link |
+|:---|:---|:---|:---:|:---:|
+| **Chectime** &nbsp;🥉 `GURU2 우수상` | 안드로이드 일정·시간 관리 앱 | 타이머 · 스톱워치 기능 개발 | `2025.01` | [![Repo](https://img.shields.io/badge/-Chectime-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/Chectime) |
+| **THE MAZE ESCAPE** &nbsp;🥉 `GURU1 우수상` | Unity 3D 미로 탈출 게임 (첫 개발 프로젝트) | 개발 | | 비공개 |
+| **Tiny Second-Hand Platform** | 시큐어 코딩을 적용한 Flask 중고거래 백엔드 (JWT 인증, 해시 저장, 입력값 화이트리스트 검증) | 단독 | | [![Repo](https://img.shields.io/badge/-tiny--second--hand-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/tiny-second-hand-platform) |
+| **Socket Boiler Monitor** | `select()` 기반 TCP 소켓 보일러 온도 제어·모니터링, Wireshark로 프로토콜 검증 | 팀원 | `2024` | [![Repo](https://img.shields.io/badge/-socket--boiler--monitor-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/socket-boiler-monitor) |
+| **VibeGuard** | AI로 짠 Python 웹서비스의 배포 전 보안·개인정보 점검 도구 (소프트웨어개발보안경진대회) | 팀원 | `2026` | - |
+| **ARP Spoofing** | 화이트햇 스쿨 3기 네트워크 공격·탐지 실습 | 개발 | `2025` | [![Repo](https://img.shields.io/badge/-ARPSPOOFING-181717?style=flat-square&logo=github)](https://github.com/jeonminju2/ARPSPOOFING) |
 
 ---
 
@@ -303,6 +316,14 @@
 
 <div align="center">
 
+| Certification | Score |
+|:---|:---:|
+| ![TOEIC](https://img.shields.io/badge/TOEIC-English-00A4E4?style=flat-square) | `865` |
+| ![PCCE](https://img.shields.io/badge/PCCE-Programmers-5A29E4?style=flat-square) | |
+
+</div>
+
+---
 
 ## 🔗 Links
 
