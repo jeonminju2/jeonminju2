@@ -33,7 +33,7 @@
 
 | Period | Institution | Details |
 |:---:|:---|:---|
-| `2026.03 ~ 2028.02 expected` | **Kookmin University** | School of Software (Transfer) |
+| `2026.03 ~ 2028.02 expected` | **Kookmin University** | School of Software |
 
 ---
 
