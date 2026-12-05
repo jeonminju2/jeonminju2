@@ -318,7 +318,7 @@
 
 | Certification | Score |
 |:---|:---:|
-| ![TOEIC](https://img.shields.io/badge/TOEIC-English-00A4E4?style=flat-square) | `865` |
+| ![TOEIC](https://img.shields.io/badge/TOEIC-English-00A4E4?style=flat-square) | `965` |
 | ![PCCE](https://img.shields.io/badge/PCCE-Programmers-5A29E4?style=flat-square) | |
 
 </div>
